@@ -9,9 +9,9 @@
 - **Оптимізація:** Селектори використовуються для ефективного доступу до стану.
 - **Стилізація:** Всі компоненти стилізовано за допомогою Tailwind CSS.
 
-Демо додатку розгорнуто на платформі **Vercel**: [https://hw46react-01082025.vercel.app/](https://hw46react-01082025.vercel.app/)
+Демо додатку розгорнуто на платформі **Vercel**: [https://hw48react-09082025.vercel.app/](https://hw48react-09082025.vercel.app/)
 
-Вихідний код додатку знаходиться на **GitHub**: [GitHub репозиторій](https://github.com/Oleksandr-VFU/hw47react-02082025.git)
+Вихідний код додатку знаходиться на **GitHub**: [GitHub репозиторій](https://github.com/Oleksandr-VFU/hw48react-09082025.git)
 
 ---
 ## Структура проекту
