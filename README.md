@@ -1,12 +1,63 @@
-# React + Vite
+## Опис проекту
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Це навчальний React проект "Лічильник" з інтеграцією Redux Toolkit з асинхронними операціями, створений за допомогою Vite та стилізовано за допомогою Tailwind. Мета проекту — продемонструвати сучасний підхід до централізованого управління станом та асинхронних дій у Redux, а також можливостями стилізації всього додатку за допомогою утилітарного фреймворку Tailwind CSS:
 
-Currently, two official plugins are available:
+- **Слайси через createSlice:** Управління станом реалізовано за допомогою слайсів, створених через `createSlice`, які містять редюсери та автоматично згенеровані дії.
+- **Асинхронні дії через createAsyncThunk:** Для роботи з асинхронними операціями використовується `createAsyncThunk`, що дозволяє легко організувати асинхронну логіку (наприклад, запити до API).
+- **Обробка станів асинхронних дій:** Слайси оновлені для обробки станів `pending`, `fulfilled` та `rejected` асинхронних дій, що дозволяє відображати статуси завантаження, успіху чи помилки.
+- **Підключення асинхронних дій у компонентах:** Для виклику асинхронних дій використовується `useDispatch`, а для доступу до стану — `useSelector`.
+- **Оптимізація:** Селектори використовуються для ефективного доступу до стану.
+- **Стилізація:** Всі компоненти стилізовано за допомогою Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Демо додатку розгорнуто на платформі **Vercel**: [https://hw46react-01082025.vercel.app/](https://hw46react-01082025.vercel.app/)
 
-## Expanding the ESLint configuration
+Вихідний код додатку знаходиться на **GitHub**: [GitHub репозиторій](https://github.com/Oleksandr-VFU/hw47react-02082025.git)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+## Структура проекту
+
+```
+hw9-rtk-async-app/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── CounterManager.jsx
+│   │   └── CounterDisplay.jsx
+│   ├── redux/
+│   │   ├── counterSlice.js
+│   │   └── store.js
+│   ├── App.jsx
+│   ├── main.jsx
+|   |── index.css
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## Локальний запуск
+
+1. **Клонувати репозиторій:**
+    ```bash
+    git clone https://github.com/Oleksandr-VFU/hw46react-01082025.git
+    cd hw9-rtk-async-app
+    ```
+
+2. **Встановити залежності:**
+    ```bash
+    npm install
+    ```
+
+3. **Запустити проект:**
+    ```bash
+    npm run dev
+    ```
+
+4. Відкрити [http://localhost:5173](http://localhost:5173) у браузері.
+
+---
+
+## Ліцензія
+
+Освітній проект. Всі права захищено.
