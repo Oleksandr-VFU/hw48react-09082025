@@ -5,7 +5,7 @@ import './App.css'
 function App() {
   return (
     <>
-      <h1>Рефакторинг існуючого Redux Toolkit проекту з використанням асинхронних дій</h1>
+      <h1>Інтеграція Tailwind CSS y React проект "Лічильник з запитом по API"</h1>
       <CounterManager />
     </>
   )
